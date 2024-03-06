@@ -1,3 +1,14 @@
+# What is the ICPC?
+ICPC is short for the International Collegiate Programming Competition. This is a well-regarded competition where competitors can eventually get to the world championships if they compete in Division 1. We attend the PNW Regional ICPC, but if you compete in D1 you could get to the World ICPC. Attending will look good on your resume and it’s also pretty fun and accessible to underclassmen as well because there are two divisions. If you place in the top 3 in the region or on site, your team will get medals and/or plaques. To participate you need to have finished CSCI 141 or an equivalent course, be born in 2000 or later, and must have started post-secondary studies in 2019 or later, HOWEVER you can submit an appeal to ICPC and get an exception for the age and start year restrictions. You can find more information on the ICPC regionals website http://www.acmicpc-pacnw.org/.
+
+# WWU's History With the ICPC
+WWU used to participate in the ICPC, but took a long hiatus until former CPC President Dani Sprauge started the Competitive Programming Club in 2022, during the Covid era, so WWU competed remotely.
+
+Then in 2023, former CPC President Robin Preble took two teams to compete in-person at UW Tacoma in D2. The two teams secured 1st and 2nd in D2 on-site, and the top team secured 5th place in the region.
+
+In 2024, CPC's current President Indie Cowan took 6 teams down to the ICPC PNW Regional at UW Tacoma. 5 of the teams competed in D2, and 1 team competed in D1. The D2 teams swept 1st, 2nd, 3rd, and 7th place on-site and 3rd, 4th and 5th in the region. The D1 team got 41st place out of 64 teams.
+
+
 ICPC Pacific NW Region: http://www.acmicpc-pacnw.org/
 
 Regional results, problems, and solutions: http://www.acmicpc-pacnw.org/results.htm
