@@ -36,7 +36,7 @@ _Joe Ewert, Joey Capps, Sky Duryee, Owen Wright, Indie Cowan, and Ethan Temple p
 | 2015 | 35, 52 | 13, 16, 25 | [D1](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html), [D2](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html) |
 | 2016 | 88 | ? | [D1](http://www.acmicpc-pacnw.org/scoreboard/2016/ACM%20Pacific%20Northwest%20Regional%20Programming%20Contest.html) |
 | 2017 | 48 | 25, 33, 44 | [D1](http://www.acmicpc-pacnw.org/ProblemSet/2017/index2.html), [D2](http://www.acmicpc-pacnw.org/ProblemSet/2017/index2.html) |
-| 2018 | | 24, 53, 54 | [D2](http://www.acmicpc-pacnw.org/scoreboard/2022/index2.html) |
+| 2021 | | 24, 53, 54 | [D2](http://www.acmicpc-pacnw.org/scoreboard/2022/index2.html) |
 | 2022 | | 5, 17 (1, 2 on-site) | [D2](http://www.acmicpc-pacnw.org/scoreboard/Spring2023/index2.html) |
 | 2023 | 41 (7 on-site) | 3, 4, 5, 29, 34 (1, 2, 3 on-site) | [D1](http://www.acmicpc-pacnw.org/scoreboard/2023/index_D1.html), [D2](http://www.acmicpc-pacnw.org/scoreboard/2023/index_D2.html) |
 
