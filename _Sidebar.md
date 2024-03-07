@@ -1,6 +1,6 @@
 ### Quick Links
 
-* **[Home](Home "wikilink")**
+**[Home](Home "wikilink")**
 * **[About the CPC](About-the-CPC "wikilink")**
 * **[WWU CS Dept Info](WWU-CS-Department-Information "wikilink")**
 * **[ICPC Info](ICPC-Info "wikilink")**
