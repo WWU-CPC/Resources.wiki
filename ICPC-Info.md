@@ -4,6 +4,12 @@ _WWU teams gathered and posing for a photo in the introduction room at the 2023 
 
 The International Collegiate Programming Contest (ICPC) is a well-regarded competition where teams of 3 compete for a World Championship title. The contest consists of two rounds. To get to the World Championships, you must snatch the top 2 spots at your regional competition. The regional competition has two divisions, D1 and D2. D1 is more for serious and seasoned competitors (you must compete in this divison to get to the worldwide competition) and D2 is for competitors just getting into the activity. Western attends the PNW Regional ICPC. Attending will look good on your resume and it’s also pretty fun and accessible to underclassmen as well due to the two divisions, although the CPC hopes to make Western students competitive enough to compete in D1. The CPC decides who will go to the ICPC to represent Western via a local contest, because WWU can only send 6 teams. If you place in the top 3 in the region or on site at the ICPC in either division , your team will get medals and/or plaques. To participate you need to have finished CSCI 141 or an equivalent course, be born in 2000 or later, and must have started post-secondary studies in 2019 or later, HOWEVER you can submit an appeal to ICPC and get an exception for the age and start year restrictions. You can find more information on the [ICPC PNW Regional website](http://www.acmicpc-pacnw.org/), and the [ICPC Global website](https://icpc.global/).
 
+# What is the competition like?
+Regional results, problems, and solutions: http://www.acmicpc-pacnw.org/results.html
+Global event problems: https://icpcarchive.github.io/
+Usually the school will put us up in a hotel the night before the competition. Then we usually have to get to UW Tacoma at 9am, and they go over the rules and format at 10am. The competition goes from 11am-6pm. During the competition, teams of 3 each get one computer, and no internet but as much paper documentation as they want. They have 5 hours to solve as many of the ~13 problems given to them as possible. You receive the problems in paper packets, submit online and get automatic feedback on your submissions. They freeze the leaderboard 1 hour before the end of the competition, and after it ends they go over all of the problems, and what happened in the last hour and reveal the winners. This process will probably take at least two hours (longer than they say!!). Then we drive back to Bellingham, and usually get dinner (on the school) on the way back.
+
+
 # WWU's History With the ICPC
 ![Joe Ewert, Joey Capps, Sky Duryee, Owen Wright, Indie Cowan, and Ethan Temple pose with their medals from the 2022 ICPC PNW Regional Contest.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_4168.jpeg)
 _Joe Ewert, Joey Capps, Sky Duryee, Owen Wright, Indie Cowan, and Ethan Temple pose with their medals from the 2022 ICPC PNW Regional Contest._
@@ -31,15 +37,6 @@ _Joe Ewert, Joey Capps, Sky Duryee, Owen Wright, Indie Cowan, and Ethan Temple p
 | 2022 | | 5, 17 (1, 2 on-site) | [D2](http://www.acmicpc-pacnw.org/scoreboard/Spring2023/index2.html) |
 | 2023 | 41 (7 on-site) | 3, 4, 5, 29, 34 (1, 2, 3 on-site) | [D1](http://www.acmicpc-pacnw.org/scoreboard/2023/index_D1.html), [D2](http://www.acmicpc-pacnw.org/scoreboard/2023/index_D2.html) |
 
+
 ![Sky Duryee, Ethan Temple, and Joey Capps pose with their medals and plaque for winning first place on site in D2 at the 2022 ICPC PNW Regional Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_4161.jpeg)
 _Sky Duryee, Ethan Temple, and Joey Capps pose with their medals and plaque for winning 1st place on site in D2 at the 2022 ICPC PNW Regional Competition._
-
-
-ICPC Pacific NW Region: http://www.acmicpc-pacnw.org/
-
-Regional results, problems, and solutions: http://www.acmicpc-pacnw.org/results.htm
-<br></br>
-
-ICPC Global: https://icpc.global/
-
-Global event problems: https://icpcarchive.github.io/
