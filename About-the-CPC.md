@@ -1,6 +1,6 @@
 ![The CPC poses for a photo at a weekly meeting.](https://github.com/WWU-CPC/Resources/blob/main/photos/cpc_meeting7.jpg)
-# What is our mission?
 _The CPC poses for a photo at a weekly meeting._
+# What is our mission?
 
 ### To prepare all students to excel in their future career goals in an inclusive and fun environment!
 # How do we do this?
