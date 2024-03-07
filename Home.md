@@ -1,5 +1,5 @@
 ## Welcome to the CPC Resources wiki!
-![Three students work hard on a programming problem at the Winter 2024 CPC Programming Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/CK4A5312%20(1).JPG)
+![Three students work hard on a programming problem at the Spring 2024 CPC Programming Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/CK4A5312%20(1).JPG)
 _Three students work hard on a programming problem at the Winter 2024 CPC Programming Competition._
 
 Here you can find everything you need to know about the Competitive Programming Club and the ICPC.
