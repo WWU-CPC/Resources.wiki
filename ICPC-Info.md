@@ -6,7 +6,7 @@ ICPC is short for the International Collegiate Programming Contest. This is a we
 ![Sky Duryee, Ethan Temple, and Joey Capps pose with their medals and plaque for winning first place on site in D2 at the 22 ICPC PNW Regional Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_4161.jpeg)
 ![Joe Ewert, Joey Capps, Sky Duryee, Owen Wright, Indie Cowan, and Ethan Temple pose with their medals from the 22 ICPC PNW Regional Contest.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_4168.jpeg)
 ## WWU Teams' Rankings Historically
-| Year | D2 | D1 | Scoreboards |
+| Year | D1 | D2 | Scoreboards |
 | :---: | :---: | :---: | :---: |
 | 1997 | 17,28 | | [D1](http://www.acmicpc-pacnw.org/Standings/1997/97Results.htm) |
 | 1998 | 19, 49 | | [D1](http://www.acmicpc-pacnw.org/Standings/1998/98Results.htm) |
