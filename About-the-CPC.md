@@ -26,7 +26,7 @@ The club was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/
 ### Officer: [Owen Wright](https://www.linkedin.com/in/owen-wright-9bab38256/)
 
 ## The CPC welcomes every Western student no matter their major, experience level, gender or race, and we would love to have you at our next meeting!
-### Join our [Discord](https://discord.gg/SRvCZyF8sC) to keep updated on our meeting times and events.
+### Join our [Discord](https://discord.gg/SRvCZyF8sC) to keep updated on our meeting times and events!
 
 ![The CPC poses for a photo at one of their weekly meetings.](https://github.com/WWU-CPC/Resources/blob/main/photos/cpc_meeting4.jpg)
 _The CPC poses for a photo at one of their weekly meetings._
