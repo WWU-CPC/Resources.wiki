@@ -19,3 +19,13 @@
 - **Senior Research Instead of Senior Project:** If you’re planning to go into research or academia, doing research instead of a senior project is a great idea. You can do this most easily if you’re already in a research group, but if you’re not you can talk to professors and see if they’d like to work with you on this.
 - **Department Picnics:** They happen once a quarter and it means free food, connecting with peers + professors and potentially getting cool swag in a raffle.
 - **Summer Research Scholarships:** If you’re doing research over the summer as an undergraduate student, you can apply to be paid $7,000 to live off of through the school break. More info here: https://cse.wwu.edu/summer-research
+
+
+# How to Get Involved in the Department
+## Why would I do that?
+Getting involved...
+- …increases your chances of getting into the major significantly by distinguishing you from your peers.
+- …will fill up your resume. (Check out the [tutoring section](https://docs.google.com/document/d/12CVMrodnrBJ2imfgu2Qb5DcFgAwWQzvLtHn_sAUhMvM/edit#heading=h.dmrvjfxunx6m) to learn about the easiest way to get a position on your resume)
+- …can connect you with peers, giving you a support network and people to get job references from.
+- …can provide you with a place to grow in your skills and hobbies.
+- …is a way to give back to the department and help others along the same journey you followed.
