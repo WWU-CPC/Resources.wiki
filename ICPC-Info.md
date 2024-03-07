@@ -8,19 +8,19 @@ ICPC is short for the International Collegiate Programming Contest. This is a we
 ## WWU Teams' Rankings Historically
 | Year | D1 | D2 | Scoreboards |
 | :---: | :---: | :---: | :---: |
-| 1997 | 17,28 | | [D1](http://www.acmicpc-pacnw.org/Standings/1997/97Results.htm) |
-| 1998 | 19, 49 | | [D1](http://www.acmicpc-pacnw.org/Standings/1998/98Results.htm) |
-| 1999 | 18, 26 | | [D1](http://www.acmicpc-pacnw.org/Standings/1999/FinalStandings.htm) |
-| 2000 | 20 | | [D1](http://www.acmicpc-pacnw.org/Standings/2000/Standing.htm) |
-| 2001 | 21, 57 | | [D1](http://www.acmicpc-pacnw.org/Standings/2001/standings.htm) |
-| 2002 | 25, 33, 67 | | [D1](http://www.acmicpc-pacnw.org/Standings/2002/standings.htm) |
-| 2003 | 27, 41, 48 | | [D1](http://www.acmicpc-pacnw.org/Standings/2003/results2003.htm) |
-| 2004 | 13, 21 | | [D1](http://www.acmicpc-pacnw.org/Standings/2004/Results.htm) |
-| 2005 | 42, 43 | | [D1](http://www.acmicpc-pacnw.org/Standings/2005/Results.htm) |
-| 2006 | 35, 37 | | [D1](http://www.acmicpc-pacnw.org/Standings/2006/results.htm) |
-| 2007 | 47, 62 | | [D1](http://www.acmicpc-pacnw.org/Standings/2007.htm) |
-| 2011 | 66, 68, 69 | | [D1](http://www.acmicpc-pacnw.org/Standings/pacnw2011finalstandings.html) |
-| 2012 | 63, 70, 72, 73, 78 | | [D1](http://www.acmicpc-pacnw.org/Standings/2012/index.html) |
+| 1997 | 17,28 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/1997/97Results.htm) |
+| 1998 | 19, 49 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/1998/98Results.htm) |
+| 1999 | 18, 26 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/1999/FinalStandings.htm) |
+| 2000 | 20 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/2000/Standing.htm) |
+| 2001 | 21, 57 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/2001/standings.htm) |
+| 2002 | 25, 33, 67 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/2002/standings.htm) |
+| 2003 | 27, 41, 48 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/2003/results2003.htm) |
+| 2004 | 13, 21 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/2004/Results.htm) |
+| 2005 | 42, 43 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/2005/Results.htm) |
+| 2006 | 35, 37 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/2006/results.htm) |
+| 2007 | 47, 62 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/2007.htm) |
+| 2011 | 66, 68, 69 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/pacnw2011finalstandings.html) |
+| 2012 | 63, 70, 72, 73, 78 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/2012/index.html) |
 | 2014 | 27 | 7, 8, 9 | [D1](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html) [D2](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html) |
 | 2015 | 35, 52 | 13, 16, 25 | [D1](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html) [D2](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html) |
 | 2016 | 88 | ? | [D1](http://www.acmicpc-pacnw.org/scoreboard/2016/ACM%20Pacific%20Northwest%20Regional%20Programming%20Contest.html) |
