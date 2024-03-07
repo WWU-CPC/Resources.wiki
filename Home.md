@@ -2,22 +2,23 @@
 ![Three students work hard on a programming problem at the Spring 2024 CPC Programming Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/CK4A5312%20(1).JPG)
 _Three students work hard on a programming problem at the Winter 2024 CPC Programming Competition._
 
-## Here you can find everything you need to know about the Competitive Programming Club and the ICPC.
+### Here you can find everything you need to know about the Competitive Programming Club and the ICPC.
 
-## We have also stored here all of the useful information we have for you. This includes career advice, WWU CS Department information, and more!
+### We have also stored here all of the useful information we have for you. This includes career advice, WWU CS Department information, and more!
 
-## Don't forget to join our [Discord](https://discord.gg/SRvCZyF8sC) to stay up to date!
+### Don't forget to join our [Discord](https://discord.gg/SRvCZyF8sC) to stay up to date!
 
 
 ## Quick Links:
-### **[Home](Home "wikilink")**
-### **[About the CPC](About-the-CPC "wikilink")**
-### **[WWU CS Dept Info](WWU-CS-Department-Information "wikilink")**
-### **[ICPC Info](ICPC-Info "wikilink")**
-### **[Coding Practice Info](Coding-Practice-Info "wikilink")**
-### **[Career Info](Career-Info "wikilink")**
-### **[Presentations](Presentations "wikilink")**
-### **[Other Resources](Other-Resources "wikilink")**
+- **[Home](Home "wikilink")**
+- **[About the CPC](About-the-CPC "wikilink")**
+- **[WWU CS Dept Info](WWU-CS-Department-Information "wikilink")**
+- **[ICPC Info](ICPC-Info "wikilink")**
+- **[CPC Programming Competitions](PC-Programming-Competitions "wikilink")**
+- **[Coding Practice Info](Coding-Practice-Info "wikilink")**
+- **[Career Info](Career-Info "wikilink")**
+- **[Presentations](Presentations "wikilink")**
+- **[Other Resources](Other-Resources "wikilink")**
 
 ![Three students work hard on a programming problem at the Winter 2024 CPC Programming Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_5356.JPG)
 _Three students work hard on a programming problem at the Winter 2024 CPC Programming Competition._
