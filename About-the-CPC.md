@@ -28,7 +28,7 @@ The club was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/
 # What events do we throw?
 We hold weekly meetings (join our [Discord](https://discord.gg/SRvCZyF8sC) for location and time) where we do icebreakers, talk about resources for school and career, and mostly practice doing Leetcode problems. We also throw events like our quarterly [CPC Programming Competition](CPC-Programming-Competitions "wikilink")!
 
-## The CPC welcomes every Western student no matter their major, experience level, gender, race, or sexual identity, and we would love to have you at our next meeting!
+## The CPC welcomes every Western student, regardless of their major, experience level, gender, race, sexual identity, or ability. We are committed to ensuring our meetings are accessible and will gladly make accommodations to meet the needs of all attendees. We want you at our next meeting!
 ### Join our [Discord](https://discord.gg/SRvCZyF8sC) to keep updated on our meeting times and events!
 
 ![The CPC poses for a photo at one of their weekly meetings.](https://github.com/WWU-CPC/Resources/blob/main/photos/cpc_meeting4.jpg)
