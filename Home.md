@@ -8,9 +8,11 @@ Don't forget to join our [Discord](https://discord.gg/SRvCZyF8sC) to stay up to 
 
 
 ## Quick Links:
-### - [About the CPC](https://github.com/WWU-CPC/Resources/wiki/About-the-CPC)
-### - [WWU CS Dept Info](https://github.com/WWU-CPC/Resources/wiki/WWU-CS-Department-Information)
-### - [ICPC Info](https://github.com/WWU-CPC/Resources/wiki/ICPC-Info)
-### - [Coding Practice Info](https://github.com/WWU-CPC/Resources/wiki/Coding-Practice-Info)
-### - [Career Info](https://github.com/WWU-CPC/Resources/wiki/Career-Info)
-### - [Other Resources](https://github.com/WWU-CPC/Resources/wiki/Other-Resources)
+### **[Home](Home "wikilink")**
+### **[About the CPC](About-the-CPC "wikilink")**
+### **[WWU CS Dept Info](WWU-CS-Department-Information "wikilink")**
+### **[ICPC Info](ICPC-Info "wikilink")**
+### **[Coding Practice Info](Coding-Practice-Info "wikilink")**
+### **[Career Info](Career-Info "wikilink")**
+### **[Presentations](Presentations "wikilink")**
+### **[Other Resources](Other-Resources "wikilink")**
