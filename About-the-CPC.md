@@ -12,9 +12,9 @@
 The club was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/) in 2022 for the purpose of competing in the then-remote (covid) ICPC competition. Once Dani graduated, [Robin Preble](https://www.linkedin.com/in/robin-preble/) took over the club until they decided to focus on other activities. At that point, [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/) took on the presidency, and she is still the president of the club as of Winter, 2024. Since this last change in leadership, the club has expanded to doing more than ICPC prep, but it still considers doing well at the ICPC an important goal.
 
 # Who Are Our Officers?
-### President: Indie Cowan
+### President: [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/)
 ### Vice President: Sky Duryee
-### Officer: Autumn Davis
+### Officer: [Autumn Davis](https://www.linkedin.com/in/autumn-davis-978640280/)
 ### Officer: Alice Griffith
-### Officer: Megan Lindhorst
-### Officer: Owen Wright
+### Officer: [Megan Lindhorst](https://www.linkedin.com/in/meghan-lindhorst-ba7aab225/)
+### Officer: [Owen Wright](https://www.linkedin.com/in/owen-wright-9bab38256/)
