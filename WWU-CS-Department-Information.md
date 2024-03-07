@@ -38,7 +38,7 @@ Getting involved...
 - TAs always get paid. 
 - Hours depend on the class.
 
-## Become a Research Assistant (RA)
+### Become a Research Assistant (RA)
 - Each research group is vastly different in terms of type of work, hours worked per week, if you get paid or not, and etc. 
 - Being a research assistant is a great opportunity to boost your resume, increase your chances of being admitted to a graduate school, and much more. 
 - Best to only do research for one group at a time, and be transparent about your involvement in groups to faculty you are trying to work with. 
