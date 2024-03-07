@@ -1,5 +1,5 @@
 # What is our mission?
-Preparing students for industry. 
+### To prepare students to excel in their future career goals in a fun environment.
 ## How do we do it?
 - **Focus on networking:** make club meetings social with icebreakers and groupwork so that people can get to know each other.
 - **Focus on technical interview prep:** Dooooo the leetcode problems and the like. This is the focal point of the CPC.
