@@ -70,7 +70,7 @@ Getting involved...
 - IMPORTANT TO NOTE: YOU CAN DO RESEARCH INSTEAD OF A SENIOR PROJECT.
 - Check out [Brian Hutchinson's take on research at WWU](https://fw.cs.wwu.edu/~hutchib2/research101.html) 
 - Look at the [Faculty Directory](https://cs.wwu.edu/faculty) to see professor's research interests
-- **CHECK OUT THE DOCUMENT LINKED BELOW FOR MORE DETAILED INFORMATION ON GROUPS**
+- **CHECK OUT [THIS DOCUMENT](https://docs.google.com/document/d/12CVMrodnrBJ2imfgu2Qb5DcFgAwWQzvLtHn_sAUhMvM/edit?usp=sharing) FOR MORE DETAILED INFORMATION ON GROUPS**
 
 
 ### Become a Tutor
