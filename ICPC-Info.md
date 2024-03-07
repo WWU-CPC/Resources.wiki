@@ -28,6 +28,7 @@ _Joe Ewert, Joey Capps, Sky Duryee, Owen Wright, Indie Cowan, and Ethan Temple p
 | 2018 | | 24, 53, 54 | [D2](http://www.acmicpc-pacnw.org/scoreboard/2022/index2.html) |
 | 2022 | | 5, 17 (1, 2 on-site) | [D2](http://www.acmicpc-pacnw.org/scoreboard/Spring2023/index2.html) |
 | 2023 | 41 (7 on-site) | 3, 4, 5, 29, 34 (1, 2, 3 on-site) | [D1](http://www.acmicpc-pacnw.org/scoreboard/2023/index_D1.html), [D2](http://www.acmicpc-pacnw.org/scoreboard/2023/index_D2.html) |
+
 ![Sky Duryee, Ethan Temple, and Joey Capps pose with their medals and plaque for winning first place on site in D2 at the 22 ICPC PNW Regional Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_4161.jpeg)
 _Sky Duryee, Ethan Temple, and Joey Capps pose with their medals and plaque for winning first place on site in D2 at the 22 ICPC PNW Regional Competition._
 
