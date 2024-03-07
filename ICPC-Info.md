@@ -43,3 +43,9 @@ _Joe Ewert, Joey Capps, Sky Duryee, Owen Wright, Indie Cowan, and Ethan Temple p
 
 ![Sky Duryee, Ethan Temple, and Joey Capps pose with their medals and plaque for winning first place on site in D2 at the 2022 ICPC PNW Regional Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_4161.jpeg)
 _Sky Duryee, Ethan Temple, and Joey Capps pose with their medals and plaque for winning 1st place on site in D2 at the 2022 ICPC PNW Regional Competition._
+
+# Links
+- Check if you're eligible: https://icpc.global/regionals/rules
+- PacNW Regional ICPC Website:  http://www.acmicpc-pacnw.org/
+- ICPC Global Website: https://icpc.global/
+- D1 vs D2: http://www.acmicpc-pacnw.org/reg.htm
