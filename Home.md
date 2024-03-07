@@ -1,4 +1,4 @@
-## Welcome to the Resources wiki!
+## Welcome to the CPC Resources wiki!
 
 Here you can find everything you need to know about the Competitive Programming Club and the ICPC.
 
