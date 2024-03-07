@@ -27,8 +27,8 @@
 - [Department Website](https://cs.wwu.edu/)
 - [Info on the Pre-Master's/Accelerated Master's Program](https://cs.wwu.edu/computer-science-pre-masters-program)
 - [GitHub Student Developer Pack Sign-up](https://education.github.com/discount_requests/application)
-  - this gives you free access to GitHub Copilot and other educational resources!
-  - your account must be associated with your school email! if it is not yet, don't worry, you can add your school email as a secondary email account!
+  - This gives you free access to GitHub Copilot and other educational resources!
+  - Your account must be associated with your school email! if it is not yet, don't worry, you can add your school email as a secondary email account!
 - [Quizlet Magic Notes Tutorial](https://youtu.be/PsfS6pYZwJY?si=7x_7M082QV-wVy1n)
 
 
