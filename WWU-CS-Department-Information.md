@@ -38,7 +38,7 @@ If you’re doing research over the summer as an undergraduate student, you can 
 ## Links
 - [UNOFFICIAL WWU CS DISCORD](https://discord.gg/varc2vew85) JOIN THIS
 - [CS DEPARTMENT INVOLVEMENT INFORMATION (PUBLIC DOC)](https://docs.google.com/document/d/12CVMrodnrBJ2imfgu2Qb5DcFgAwWQzvLtHn_sAUhMvM/edit?usp=sharing)
-- [WWU CS Survival Guide](https://support.cs.wwu.edu/home/survival_guide/day_to_day/index.html)
+- [WWU CS Tech Survival Guide](https://support.cs.wwu.edu/home/survival_guide/day_to_day/index.html)
 - [Department Website](https://cs.wwu.edu/)
 - [Info on the Pre-Master's/Accelerated Master's Program](https://cs.wwu.edu/computer-science-pre-masters-program)
 - [GitHub Student Developer Pack Sign-up](https://education.github.com/discount_requests/application)
