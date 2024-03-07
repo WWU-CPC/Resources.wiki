@@ -51,7 +51,7 @@ If you’re doing research over the summer as an undergraduate student, you can 
 ## Why would I do that?
 Getting involved...
 - …increases your chances of getting into the major significantly by distinguishing you from your peers.
-- …will fill up your resume. (Check out the tutoring to learn about the easiest way to get a position on your resume)
+- …will fill up your resume. (Check out the tutoring section to learn about the easiest way to get a position on your resume)
 - …can connect you with peers, giving you a support network and people to get job references from.
 - …can provide you with a place to grow in your skills and hobbies.
 - …is a way to give back to the department and help others along the same journey you followed.
