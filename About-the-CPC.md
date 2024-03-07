@@ -26,7 +26,7 @@ The club was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/
 ### Officer: [Owen Wright](https://www.linkedin.com/in/owen-wright-9bab38256/)
 
 # What events do we throw?
-We hold weekly meetings (join our [Discord](https://discord.gg/SRvCZyF8sC) for location and time) where we do icebreakers, talk about resources for school and career, and mostly practice doing Leetcode problems. We also throw events like our quarterly [CPC Programming Competition]()!
+We hold weekly meetings (join our [Discord](https://discord.gg/SRvCZyF8sC) for location and time) where we do icebreakers, talk about resources for school and career, and mostly practice doing Leetcode problems. We also throw events like our quarterly [CPC Programming Competition](CPC-Programming-Competitions "wikilink")!
 
 ## The CPC welcomes every Western student no matter their major, experience level, gender or race, and we would love to have you at our next meeting!
 ### Join our [Discord](https://discord.gg/SRvCZyF8sC) to keep updated on our meeting times and events!
