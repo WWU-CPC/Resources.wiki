@@ -1,3 +1,1 @@
-## [Abby's Ultimate Internship Guide](https://github.com/WWU-CPC/Resources/blob/93be9364fc8a132561601c6267447d85c6b871a5/presentations/Abbys_Ultimate_Internship_Guide.pdf)
-## [Dynamic Programming](https://github.com/WWU-CPC/Resources/blob/main/presentations/Dynamic%20Programming/Dynamic%20Programming.pdf)
-![test](https://github.com/WWU-CPC/Resources/blob/main/presentations/Dynamic%20Programming/video1608399910.mp4)
+[Abbys_Ultimate_Internship_Guide.pdf](https://github.com/WWU-CPC/Resources/files/14519008/Abbys_Ultimate_Internship_Guide.pdf)
