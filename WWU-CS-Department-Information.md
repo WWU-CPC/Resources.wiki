@@ -1,4 +1,5 @@
 # Department Tips + Resources To Know About
+![WWU's Communications Facility Building.](https://github.com/WWU-CPC/Resources/blob/main/photos/CF.jpeg)
 ## TALK TO YOUR ADVISOR
 It’s happened to many of us; You think you know exactly what you need to take in order to graduate, and then some random prerequisite bottleneck extends your graduation for a quarter. Or, you think you have to graduate at a certain time, but find out too late that if you had done things differently, you could have graduated sooner… don’t put yourself in that position. Plan out your graduation plan meticulously, and meet with your advisor once a quarter to confirm that you’re on the right track. A silly and avoidable mistake can waste your precious time, so don’t let it.
 ## MAKE/JOIN CLASS DISCORDS.
