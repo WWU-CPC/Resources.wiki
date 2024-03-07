@@ -7,4 +7,4 @@
 * **[Career Info](Career-Info "wikilink")**
 * **[Presentations](Presentations "wikilink")**
 * **[Other Resources](Other-Resources "wikilink")**
-* **[CPC Discord](https://discord.gg/SRvCZyF8sC)
+* **[CPC Discord](https://discord.gg/SRvCZyF8sC)**
