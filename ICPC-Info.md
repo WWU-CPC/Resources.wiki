@@ -16,7 +16,7 @@ Usually the school will put us up in a hotel the night before the competition. T
 # WWU's History With the ICPC
 ![Joe Ewert, Joey Capps, Sky Duryee, Owen Wright, Indie Cowan, and Ethan Temple pose with their medals from the 2022 ICPC PNW Regional Contest.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_4168.jpeg)
 _Joe Ewert, Joey Capps, Sky Duryee, Owen Wright, Indie Cowan, and Ethan Temple pose with their medals from the 2022 ICPC PNW Regional Contest._
-## WWU Teams' Rankings Historically
+## WWU Team Rankings at PacNW Regionals
 | Year | D1 | D2 | Scoreboards |
 | :---: | :---: | :---: | :---: |
 | 1997 | 17,28 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/1997/97Results.htm) |
