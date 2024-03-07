@@ -1,7 +1,7 @@
-### Quick Links
-* **[Home](Home "wikilink")**
-* **[About the CPC](About-the-CPC "wikilink")**
-* **[WWU CS Dept Info](WWU-CS-Department-Information "wikilink")**
+## Quick Links
+### **[Home](Home "wikilink")**
+### **[About the CPC](About-the-CPC "wikilink")**
+### **[WWU CS Dept Info](WWU-CS-Department-Information "wikilink")**
 * **[ICPC Info](ICPC-Info "wikilink")**
 * **[Coding Practice Info](Coding-Practice-Info "wikilink")**
 * **[Career Info](Career-Info "wikilink")**
