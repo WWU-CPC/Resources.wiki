@@ -1,10 +1,10 @@
 # What is the ICPC?
 ![WWU teams gathered and posing for a photo in the introduction room at the ICPC PNW Regional at UW Tacoma.](https://github.com/WWU-CPC/Resources/blob/main/photos/PXL_20240224_184321509.MP%20(1).jpg)
-ICPC is short for the International Collegiate Programming Contest. This is a well-regarded competition where competitors can eventually get to the world championships if they compete in Division 1. We attend the PNW Regional ICPC, but if you compete in D1 you could get to the World ICPC. Attending will look good on your resume and it’s also pretty fun and accessible to underclassmen as well because there are two divisions. If you place in the top 3 in the region or on site, your team will get medals and/or plaques. To participate you need to have finished CSCI 141 or an equivalent course, be born in 2000 or later, and must have started post-secondary studies in 2019 or later, HOWEVER you can submit an appeal to ICPC and get an exception for the age and start year restrictions. You can find more information on the ICPC regionals website http://www.acmicpc-pacnw.org/.
+The International Collegiate Programming Contest (ICPC) is a well-regarded competition where teams of 3 compete for a World Championship title. The contest consists of two rounds. To get to the World Championships, you must snatch the top 2 spots at your regional competition. The regional competition has two divisions, D1 ans D2. D1 is more for serious and seasoned competitors (you must compete in this divison to get to the worldwide competition) and D2 is for competitors just getting into the activity. Western attends the PNW Regional ICPC. Attending will look good on your resume and it’s also pretty fun and accessible to underclassmen as well due to the two divisions, although the CPC hopes to make Western students competitive enough to compete in D1. The CPC decides who will go to the ICPC to represent Western via a local contest, because WWU can only send 6 teams. If you place in the top 3 in the region or on site in either division, your team will get medals and/or plaques. To participate you need to have finished CSCI 141 or an equivalent course, be born in 2000 or later, and must have started post-secondary studies in 2019 or later, HOWEVER you can submit an appeal to ICPC and get an exception for the age and start year restrictions. You can find more information on the ICPC regionals website http://www.acmicpc-pacnw.org/.
 
 # WWU's History With the ICPC
-![Sky Duryee, Ethan Temple, and Joey Capps pose with their medals and plaque for winning first place on site in D2 at the 22 ICPC PNW Regional Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_4161.jpeg)
 ![Joe Ewert, Joey Capps, Sky Duryee, Owen Wright, Indie Cowan, and Ethan Temple pose with their medals from the 22 ICPC PNW Regional Contest.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_4168.jpeg)
+_Joe Ewert, Joey Capps, Sky Duryee, Owen Wright, Indie Cowan, and Ethan Temple pose with their medals from the 22 ICPC PNW Regional Contest._
 ## WWU Teams' Rankings Historically
 | Year | D1 | D2 | Scoreboards |
 | :---: | :---: | :---: | :---: |
@@ -28,7 +28,8 @@ ICPC is short for the International Collegiate Programming Contest. This is a we
 | 2018 | | 24, 53, 54 | [D2](http://www.acmicpc-pacnw.org/scoreboard/2022/index2.html) |
 | 2022 | | 5, 17 (1, 2 on-site) | [D2](http://www.acmicpc-pacnw.org/scoreboard/Spring2023/index2.html) |
 | 2023 | 41 (7 on-site) | 3, 4, 5, 29, 34 (1, 2, 3 on-site) | [D1](http://www.acmicpc-pacnw.org/scoreboard/2023/index_D1.html), [D2](http://www.acmicpc-pacnw.org/scoreboard/2023/index_D2.html) |
-
+![Sky Duryee, Ethan Temple, and Joey Capps pose with their medals and plaque for winning first place on site in D2 at the 22 ICPC PNW Regional Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_4161.jpeg)
+_Sky Duryee, Ethan Temple, and Joey Capps pose with their medals and plaque for winning first place on site in D2 at the 22 ICPC PNW Regional Competition._
 
 WWU used to participate in the ICPC, but took a long hiatus until former CPC President Dani Sprauge started the Competitive Programming Club in 2022, during the Covid era, so WWU competed remotely.
 
