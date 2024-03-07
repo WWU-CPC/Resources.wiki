@@ -21,13 +21,13 @@ ICPC is short for the International Collegiate Programming Contest. This is a we
 | 2007 | 47, 62 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/2007.htm) |
 | 2011 | 66, 68, 69 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/pacnw2011finalstandings.html) |
 | 2012 | 63, 70, 72, 73, 78 | N/A | [D1](http://www.acmicpc-pacnw.org/Standings/2012/index.html) |
-| 2014 | 27 | 7, 8, 9 | [D1](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html) [D2](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html) |
-| 2015 | 35, 52 | 13, 16, 25 | [D1](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html) [D2](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html) |
+| 2014 | 27 | 7, 8, 9 | [D1](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html), [D2](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html) |
+| 2015 | 35, 52 | 13, 16, 25 | [D1](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html), [D2](http://www.acmicpc-pacnw.org/ProblemSet/2014/html.all/index2.html) |
 | 2016 | 88 | ? | [D1](http://www.acmicpc-pacnw.org/scoreboard/2016/ACM%20Pacific%20Northwest%20Regional%20Programming%20Contest.html) |
-| 2017 | 48 | 25, 33, 44 | [D1](http://www.acmicpc-pacnw.org/ProblemSet/2017/index2.html) [D2](http://www.acmicpc-pacnw.org/ProblemSet/2017/index2.html) |
+| 2017 | 48 | 25, 33, 44 | [D1](http://www.acmicpc-pacnw.org/ProblemSet/2017/index2.html), [D2](http://www.acmicpc-pacnw.org/ProblemSet/2017/index2.html) |
 | 2018 | | 24, 53, 54 | [D2](http://www.acmicpc-pacnw.org/scoreboard/2022/index2.html) |
 | 2022 | | 5, 17 (1, 2 on-site) | [D2](http://www.acmicpc-pacnw.org/scoreboard/Spring2023/index2.html) |
-| 2023 | 41 (7 on-site) | 3, 4, 5, 29, 34 (1, 2, 3 on-site) | [D1](http://www.acmicpc-pacnw.org/scoreboard/2023/index_D1.html) [D2](http://www.acmicpc-pacnw.org/scoreboard/2023/index_D2.html) |
+| 2023 | 41 (7 on-site) | 3, 4, 5, 29, 34 (1, 2, 3 on-site) | [D1](http://www.acmicpc-pacnw.org/scoreboard/2023/index_D1.html), [D2](http://www.acmicpc-pacnw.org/scoreboard/2023/index_D2.html) |
 
 
 WWU used to participate in the ICPC, but took a long hiatus until former CPC President Dani Sprauge started the Competitive Programming Club in 2022, during the Covid era, so WWU competed remotely.
