@@ -8,11 +8,11 @@ Don't forget to join our [Discord](https://discord.gg/SRvCZyF8sC) to stay up to 
 
 
 ## Quick Links:
-### **[Home](Home "wikilink")**
-### **[About the CPC](About-the-CPC "wikilink")**
-### **[WWU CS Dept Info](WWU-CS-Department-Information "wikilink")**
-### **[ICPC Info](ICPC-Info "wikilink")**
-### **[Coding Practice Info](Coding-Practice-Info "wikilink")**
-### **[Career Info](Career-Info "wikilink")**
-### **[Presentations](Presentations "wikilink")**
+### * **[Home](Home "wikilink")**
+### * **[About the CPC](About-the-CPC "wikilink")**
+### * **[WWU CS Dept Info](WWU-CS-Department-Information "wikilink")**
+### * **[ICPC Info](ICPC-Info "wikilink")**
+### * **[Coding Practice Info](Coding-Practice-Info "wikilink")**
+### * **[Career Info](Career-Info "wikilink")**
+### * **[Presentations](Presentations "wikilink")**
 ### **[Other Resources](Other-Resources "wikilink")**
