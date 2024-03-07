@@ -1,6 +1,7 @@
 # Department Tips + Resources To Know About
 - **TALK TO YOUR ADVISOR.** It’s happened to many of us; You think you know exactly what you need to take in order to graduate, and then some random prerequisite bottleneck extends your graduation for a quarter. Or, you think you have to graduate at a certain time, but find out too late that if you had done things differently, you could have graduated sooner… don’t put yourself in that position. Plan out your graduation plan meticulously, and meet with your advisor once a quarter to confirm that you’re on the right track. A silly and avoidable mistake can waste your precious time, so don’t let it.
 - **MAKE/JOIN CLASS DISCORDS.** This is NECESSARY for surviving premajor classes. Lean on each other, form study groups, make friends. Like having the TA on deck bc there’s def going to be at least one smarty pants in your class. Also, if you make the discord server you can put it on your major application :)
+  - Join the [UNOFFICIAL WWU CS DISCORD](https://discord.gg/varc2vew85) to connect with alumni and classmates!
 - **PLEASE GO TO OFFICE HOURS!!** Easy access to connecting with professors is a unique opportunity at a school of this quality. Also, shows the professor you care. Office hours are not only helpful but also open doors to work with professors down the line.
 - **Did you know about the Pre-Masters Program?** You can get your CS master's degree in just 5 years if you are getting a CS BS at Western. You should apply after you’ve gotten into the major and taken a few 300 level classes, but before you’ve taken any 400 level classes.
   - Why get a masters? You’ll make more money over the course of your life. You’ll have an advantage over other new grads. You put off the real world. Look at applications for jobs you want to get an idea of if you should get a masters.
@@ -20,10 +21,10 @@
 - **Department Picnics:** They happen once a quarter and it means free food, connecting with peers + professors and potentially getting cool swag in a raffle.
 - **Summer Research Scholarships:** If you’re doing research over the summer as an undergraduate student, you can apply to be paid $7,000 to live off of through the school break. More info here: https://cse.wwu.edu/summer-research
 ## Links
-- [UNOFFICIAL WWU CS DISCORD](https://discord.gg/varc2vew85)
+- [UNOFFICIAL WWU CS DISCORD](https://discord.gg/varc2vew85) JOIN THIS
 - [CS DEPARTMENT INVOLVEMENT INFORMATION (PUBLIC DOC)](https://docs.google.com/document/d/12CVMrodnrBJ2imfgu2Qb5DcFgAwWQzvLtHn_sAUhMvM/edit?usp=sharing)
 - [WWU CS Survival Guide](https://support.cs.wwu.edu/home/survival_guide/day_to_day/index.html)
-- [Department Website:](https://cs.wwu.edu/)
+- [Department Website](https://cs.wwu.edu/)
 - [Info on the Pre-Master's/Accelerated Master's Program](https://cs.wwu.edu/computer-science-pre-masters-program)
 - [GitHub Student Developer Pack Sign-up](https://education.github.com/discount_requests/application)
   - this gives you free access to GitHub Copilot and other educational resources!
