@@ -1,3 +1,4 @@
+![The CPC poses for a photo at a weekly meeting.](https://github.com/WWU-CPC/Resources/blob/main/photos/cpc_meeting1.jpg)
 # What is our mission?
 ### To prepare all students to excel in their future career goals in an inclusive and fun environment!
 # How do we do this?
@@ -9,6 +10,7 @@
 - **Make it fun!** We want the process to be as painless as possible! No questions are stupid questions, and everyone supports one another in a low-stakes environment made for learning.
 
 # What is our history?
+![The CPC poses for a photo in a computer lab.](https://github.com/WWU-CPC/Resources/blob/main/photos/cpc_meeting3.jpg)
 The club was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/) in 2022 for the purpose of competing in the then-remote (covid) ICPC competition. Once Dani graduated, [Robin Preble](https://www.linkedin.com/in/robin-preble/) took over the club until they decided to focus on other activities. At that point, [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/) took on the presidency, and she is still the president of the club as of Winter, 2024. Since this last change in leadership, the club has expanded to doing more than ICPC prep, but it still considers doing well at the ICPC an important goal.
 
 # Who Are Our Officers?
@@ -18,3 +20,7 @@ The club was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/
 ### Officer: Alice Griffith
 ### Officer: [Megan Lindhorst](https://www.linkedin.com/in/meghan-lindhorst-ba7aab225/)
 ### Officer: [Owen Wright](https://www.linkedin.com/in/owen-wright-9bab38256/)
+
+## The CPC welcomes every Western student no matter their major, experience level, gender or race, and we would love to have you at our next meeting!
+
+![The CPC poses for a photo at one of their weekly meetings.](https://github.com/WWU-CPC/Resources/blob/main/photos/cpc_meeting2.jpg)
