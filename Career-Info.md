@@ -1,6 +1,5 @@
 # Links
 
-- [5 Steps to Solving a Programming Problem](https://igotanoffer.com/blogs/tech/coding-interview-prep)
 - [Free ATS scan (to use on your resume)](https://igotanoffer.com/blogs/tech/coding-interview-prep)
   - [What is an ATS?](https://www.jobscan.co/blog/8-things-you-need-to-know-about-applicant-tracking-systems/)
 - [Using ChatGPT for your job search](https://youtu.be/pmnY5V16GSE?si=vdKIxJq4VbANdDxs)
