@@ -3,6 +3,8 @@
 Job Opening Newsletters:
 - IYKYK: https://www.iykyk.careers/
 - Career Brew: https://careerbrew.substack.com/about?utm_source=subscribe_email&utm_content=learn_more
+- Summer '24 Tech Internships: https://github.com/SimplifyJobs/Summer2024-Internships
+- New Grad Jobs: https://github.com/SimplifyJobs/New-Grad-Positions
 
 Tech World Updates:
 - TLDR AI: https://tldr.tech/ai?utm_source=tldrai&ref=72ef27b0-9586-11ee-86a1-a7e5892e8011
