@@ -32,7 +32,7 @@ These are relatively rare, but if there is a professor that specializes in a sub
 ## Senior Research Instead of Senior Project
 If you’re planning to go into research or academia, doing research instead of a senior project is a great idea. You can do this most easily if you’re already in a research group, but if you’re not you can talk to professors and see if they’d like to work with you on this.
 ## Department Picnics
-They happen once a quarter and it means free food, connecting with peers + professors and potentially getting cool swag in a raffle.
+They happen at the end of Fall + Spring quarters..? and it means free food, connecting with peers + professors and potentially getting cool swag in a raffle.
 ## Summer Research Scholarships
 If you’re doing research over the summer as an undergraduate student, you can apply to be paid $7,000 to live off of through the school break. More info here: https://cse.wwu.edu/summer-research
 ## Links
