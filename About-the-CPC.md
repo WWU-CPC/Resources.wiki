@@ -25,8 +25,14 @@ The club was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/
 ### Officer: [Megan Lindhorst](https://www.linkedin.com/in/meghan-lindhorst-ba7aab225/)
 ### Officer: [Owen Wright](https://www.linkedin.com/in/owen-wright-9bab38256/)
 
-# What events do we throw?
-We hold weekly meetings (join our [Discord](https://discord.gg/SRvCZyF8sC) for location and time) where we do icebreakers, talk about resources for school and career, and mostly practice doing Leetcode problems. We also throw events like our quarterly [CPC Programming Competition](CPC-Programming-Competitions "wikilink")!
+# How do I join?
+- Show up to our weekly meetings (join our [Discord](https://discord.gg/SRvCZyF8sC) for location and time)
+  - We have regular club meetings where we do icebreakers, talk about resources for school and career, and mostly practice doing Leetcode problems. 
+  - We also have Prep Hour meetings where we will follow a curriculum based on the Blind 75 problem set on [NeetCode](https://neetcode.io/practice).
+    - Here we will have a short lecture on each subsection of the Blind 75 problems and start to complete the problems in the section. 
+    - Students can do the rest of the problems throughout the week if they have time.
+- Come to our events like our quarterly [CPC Programming Competition](CPC-Programming-Competitions "wikilink")!
+  - Stay up-to-date on our events by joining our [Discord](https://discord.gg/SRvCZyF8sC)!
 
 ## The CPC welcomes every Western student, regardless of their major, experience level, gender, race, sexual identity, or ability. We are committed to ensuring our meetings are accessible and will gladly make accommodations to meet the needs of all attendees. We want you at our next meeting!
 ### Join our [Discord](https://discord.gg/SRvCZyF8sC) to keep updated on our meeting times and events!
