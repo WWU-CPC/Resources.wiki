@@ -18,7 +18,8 @@ _The CPC poses for a photo in a computer lab._
 The club was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/) in 2022 for the purpose of competing in the then-remote (covid) ICPC competition. Once Dani graduated, [Robin Preble](https://www.linkedin.com/in/robin-preble/) took over the club until they decided to focus on other activities. At that point, [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/) took on the presidency, and she is still the president of the club today. Since this last change in leadership, the club has expanded to doing more than ICPC prep, but it still considers doing well at the ICPC an important goal.
 
 # Who Are Our Officers?
-### President: [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/)
+### Co-President: [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/)
+### Co-President: [Autumn Davis](https://www.linkedin.com/in/autumn-davis-978640280/)
 ### Vice President: [Sky Duryee](https://www.linkedin.com/in/schuyler-duryee/)
 ### Officer: [Autumn Davis](https://www.linkedin.com/in/autumn-davis-978640280/)
 ### Officer: [Alice Griffith](https://www.linkedin.com/in/alice-griffith-2923a327b/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
