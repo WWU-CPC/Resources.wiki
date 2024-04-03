@@ -24,6 +24,7 @@ The club was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/
 ### Officer: Alice Griffith
 ### Officer: [Megan Lindhorst](https://www.linkedin.com/in/meghan-lindhorst-ba7aab225/)
 ### Officer: [Owen Wright](https://www.linkedin.com/in/owen-wright-9bab38256/)
+### Officer: Skyler
 
 # How do I join?
 - Show up to our weekly meetings (join our [Discord](https://discord.gg/SRvCZyF8sC) for location and time)
