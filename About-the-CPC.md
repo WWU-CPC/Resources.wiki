@@ -19,7 +19,7 @@ The club was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/
 
 # Who Are Our Officers?
 ### President: [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/)
-### Vice President: Sky Duryee
+### Vice President: [Sky Duryee](https://www.linkedin.com/in/schuyler-duryee/)
 ### Officer: [Autumn Davis](https://www.linkedin.com/in/autumn-davis-978640280/)
 ### Officer: Alice Griffith
 ### Officer: [Megan Lindhorst](https://www.linkedin.com/in/meghan-lindhorst-ba7aab225/)
