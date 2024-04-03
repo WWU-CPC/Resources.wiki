@@ -21,7 +21,7 @@ The club was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/
 ### President: [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/)
 ### Vice President: [Sky Duryee](https://www.linkedin.com/in/schuyler-duryee/)
 ### Officer: [Autumn Davis](https://www.linkedin.com/in/autumn-davis-978640280/)
-### Officer: Alice Griffith
+### Officer: [Alice Griffith](https://www.linkedin.com/in/alice-griffith-2923a327b/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
 ### Officer: [Megan Lindhorst](https://www.linkedin.com/in/meghan-lindhorst-ba7aab225/)
 ### Officer: [Owen Wright](https://www.linkedin.com/in/owen-wright-9bab38256/)
 ### Officer: [Skyler Simpson](https://www.linkedin.com/in/skyler-simpson-0aa0102a8/)
