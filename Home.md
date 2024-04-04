@@ -15,6 +15,8 @@ _Three students work hard on a programming problem at the Winter 2024 CPC Progra
 - **[WWU CS Dept Info](WWU-CS-Department-Information "wikilink")**
 - **[ICPC Info](ICPC-Info "wikilink")**
 - **[CPC Programming Competitions](CPC-Programming-Competitions "wikilink")**
+
+- - **[Prep Hour Resources](Prep-Hour-Resources "wikilink")**
 - **[Coding Practice Info](Coding-Practice-Info "wikilink")**
 - **[Career Info](Career-Info "wikilink")**
 - **[Presentations](Presentations "wikilink")**
