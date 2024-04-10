@@ -39,5 +39,5 @@ The club was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/
 ## The CPC welcomes every Western student, regardless of their major, experience level, gender, race, sexual identity, or ability. We are committed to ensuring our meetings are accessible and will gladly make accommodations to meet the needs of all attendees. We want you at our next meeting!
 ### Join our [Discord](https://discord.gg/SRvCZyF8sC) to keep updated on our meeting times and events!
 
-![The CPC poses for a photo at one of their weekly meetings.](https://github.com/WWU-CPC/Resources/blob/main/photos/sp24_meeting.png)
+![The CPC poses for a photo at one of their weekly meetings.](https://github.com/WWU-CPC/Resources/blob/main/photos/sp24_meeting_cropped.png)
 _The CPC poses for a photo at one of their weekly meetings._
