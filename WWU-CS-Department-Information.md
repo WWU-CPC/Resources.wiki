@@ -35,6 +35,8 @@ If you’re planning to go into research or academia, doing research instead of 
 They happen at the end of Fall + Spring quarters..? and it means free food, connecting with peers + professors and potentially getting cool swag in a raffle.
 ## Summer Research Scholarships
 If you’re doing research over the summer as an undergraduate student, you can apply to be paid $7,000 to live off of through the school break. More info here: https://cse.wwu.edu/summer-research
+## Western Academic Workers United (WAWU)- The WWU Student Workers Union
+WAWU is fighting for better conditions for student workers! Want to learn more or help out? Check out their website: https://www.wawu-union.org/
 ## Links
 - [UNOFFICIAL WWU CS DISCORD](https://discord.gg/varc2vew85) JOIN THIS
 - [CS DEPARTMENT INVOLVEMENT INFORMATION (PUBLIC DOC)](https://docs.google.com/document/d/12CVMrodnrBJ2imfgu2Qb5DcFgAwWQzvLtHn_sAUhMvM/edit?usp=sharing)
