@@ -9,3 +9,4 @@
 - [Secure Software Dev SOLID Technique](https://thetshaped.dev/p/solid-principles-writing-robust-and?utm_campaign=post&utm_medium=web)
 - [FREE AMAZING AMAZING RESUME REVIEW + ATS SCAN](https://www.topresume.com/)
   - seriously only use this after you've done everything you can on your own to perfect your resume because their advice is insanely good and you don't want to waste it on them telling you about x y and z
+- Awesome video by Andrew Ng on how to become an expert in a topic and how to have a good career: [link](https://youtu.be/733m6qBH-jI?si=yKwUvR8NKlLlAsCm)
