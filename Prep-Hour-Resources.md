@@ -1,3 +1,4 @@
+This is where we keep our presentations and suggested problems for our weekly prep hour. This is a good starting point for completing the [NeetCode Blind 75](https://neetcode.io/practice)!
 ## Week 1- Linked Lists and Intervals
 ### [Presentation](https://github.com/WWU-CPC/Resources/blob/f8bbeb8be29b35c49e1e30d81fad68a93a6b55c0/prep-hour/1%20Linked%20Lists%2C%20Intervals.pdf)
 ### Problem Set
