@@ -38,3 +38,11 @@ This is where we keep our presentations and suggested problems for our weekly pr
   - Harder #1: [Construct Binary Tree From Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/description/)
   - Harder #2: [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/description/)
 
+## Week 5- Heaps/Priority Queues
+### [Presentation](https://github.com/WWU-CPC/Resources/blob/4a23fae8e8c49764585ff5dd4d55681f93d527e6/prep-hour/5%20Heaps_Priority%20Queues.pdf)
+### Problem Set
+- Heaps
+  - Easier #1: [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/description/)
+  - Easier #2: [find-median-from-data-stream](https://leetcode.com/problems/find-median-from-data-stream/description/)
+  - Harder #1: [minimum-number-game](https://leetcode.com/problems/minimum-number-game/description/)
+  - Harder #2: [sort-characters-by-frequency](https://leetcode.com/problems/sort-characters-by-frequency/description/)
