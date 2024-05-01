@@ -43,6 +43,6 @@ This is where we keep our presentations and suggested problems for our weekly pr
 ### Problem Set
 - Heaps
   - Easier #1: [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/description/)
-  - Easier #2: [find-median-from-data-stream](https://leetcode.com/problems/find-median-from-data-stream/description/)
-  - Harder #1: [minimum-number-game](https://leetcode.com/problems/minimum-number-game/description/)
-  - Harder #2: [sort-characters-by-frequency](https://leetcode.com/problems/sort-characters-by-frequency/description/)
+  - Easier #2: [Find Median From Data Stream](https://leetcode.com/problems/find-median-from-data-stream/description/)
+  - Harder #1: [Minimum Number Game](https://leetcode.com/problems/minimum-number-game/description/)
+  - Harder #2: [Sort Characters by Frequency](https://leetcode.com/problems/sort-characters-by-frequency/description/)
