@@ -1,0 +1,1 @@
+![icpcEligibility2024](https://github.com/WWU-CPC/Resources/assets/129993287/a51f2346-9bb9-45d5-82fd-0ee0d8849f82)
