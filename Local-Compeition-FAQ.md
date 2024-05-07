@@ -38,8 +38,8 @@ A: Check the #team-finding channel in the [Discord](https://discord.gg/SRvCZyF8s
 A: For one local competition each year (usually Spring quarter), the top 6 eligible teams will go on to represent Western at the ICPC in Fall.
 
 ### Q: How do I know if I or my team is ICPC eligible?
-A: For a team to be eligible, all of the members must be eligible to compete in the next ICPC. Use the below flowchart to check if you're eligible, or read the [full rules](https://icpc.global/regionals/rules). **Remember that the rules are for the NEXT ICPC, so any member who won't be a Western student in the Fall isn't ICPC eligible!**. Teams that are not ICPC eligible can still compete in the local competition, but won't be in the running to move on to the ICPC.
-<img src="https://github.com/WWU-CPC/Resources/assets/129993287/a51f2346-9bb9-45d5-82fd-0ee0d8849f82" alt="Flowchart" title="ICPC Eligibility Flowchart" height="900"/> 
+A: For a team to be eligible, all of the members must be eligible to compete in the next ICPC. Use the below flowchart to check if you're eligible, or read the [full rules](https://icpc.global/regionals/rules). **Remember that the rules are for the NEXT ICPC, so any member who won't be a Western student in the Fall isn't ICPC eligible!**. Teams that are not ICPC eligible can still compete in the local competition, but won't be in the running to move on to the ICPC.  
+<img src="https://github.com/WWU-CPC/Resources/assets/129993287/a51f2346-9bb9-45d5-82fd-0ee0d8849f82" alt="Flowchart" title="ICPC Eligibility Flowchart" height="800"/> 
 
 
 ### Q: It says I need an eligibility extension. What should I do?
