@@ -22,6 +22,9 @@ A: Make sure all laptops and other devices are away and out of sight! Don't have
 ### Q: What can I bring?
 A: Yourselves, any written documentation you want, pencils/scratch paper.
 
+### Q: What programming languages can I use?
+A: You can use any language supported by the contest platform. The platform may change between quarters (we generally use HackerRank or Kattis), but will generally support a wide range of programming languages. If your language of choice isn't super rare or esoteric, it will probably be supported. (NOTE: The ICPC has stricter rules concerning languages. Check the environment in the official [rules](https://icpc.global/regionals/rules) for more details)
+
 ### Q: Can I bring my own laptop/keyboard/mouse/etc to use?
 A: No. Each team will work on 1 lab computer. Barring technical difficulties, the lab computers should be kept as-is, so no attaching extra monitors/keyboards/mice/etc, even from other unused lab computers.
 
