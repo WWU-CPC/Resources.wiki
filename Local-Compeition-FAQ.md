@@ -1,17 +1,17 @@
 # WWU CPC Quarterly Programming Competition
 ## Frequently Asked Questions
 
+### Q: What does the competition look like?
+A: Students will compete in teams of 3 (you can have a smaller team if you don't want to continue on to the ICPC), with each team working on 1 lab computer. At the start of the competition, a list of problems will become available. Your team will have 3 hours to solve as many as you can together. More difficult problems are worth more points, and problems are pass/fail, so you'll have to pass all test cases to get the points for a problem. The team with the most points at the end of the competition wins!
+
 ### Q: When is the next competition, and how do I sign up?
 A: Check the #announcements or #details-n-info channels in our [Discord](https://discord.gg/SRvCZyF8sC) to see if the next competition is scheduled yet. Team registration forms will be available there once registration opens.
 
 ### Q: Who can compete?
 A: Any current WWU student (grad or undergrad). THERE ARE ADDITIONAL RULES IF YOU WANT TO CONTINUE ON TO THE ICPC, which are detailed below.
 
-### Q: How do I sign up?
+### Q: How does my team sign up?
 A: Online forms for signing up will be posted in the Discord a few weeks before each competition.
-
-### Q: What happens during the competition?
-A: Students will compete in teams of 3, with each team working on 1 lab computer. At the start of the competition, a list of problems will become available. Your team will have 3 hours to solve as many as you can together. More difficult problems are worth more points, and problems are pass/fail, so you'll have to pass all test cases to get the points for a problem. The team with the most points at the end of the competition wins!
 
 ### Q: Where will the competition take place?
 A: Check-in in the CF lobby, and you'll be directed where to go after that. We’ll be doing opening and closing ceremonies in one of the auditoriums, and the competition will be held in the 165/167 labs.
