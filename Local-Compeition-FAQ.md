@@ -5,7 +5,7 @@
 A: Check the #announcements or #details-n-info channels in our [Discord](https://discord.gg/SRvCZyF8sC) to see if the next competition is scheduled yet. Team registration forms will be available there once registration opens.
 
 ### Q: Who can compete?
-A: Any current WWU student (grad or undergrad), but also see the rules on team formation below.
+A: Any current WWU student (grad or undergrad). THERE ARE ADDITIONAL RULES IF YOU WANT TO CONTINUE ON TO THE ICPC, which are detailed below.
 
 ### Q: How do I sign up?
 A: Online forms for signing up will be posted in the Discord a few weeks before each competition.
