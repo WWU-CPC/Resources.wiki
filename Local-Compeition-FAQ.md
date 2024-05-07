@@ -14,7 +14,7 @@ A: Any current WWU student (grad or undergrad). THERE ARE ADDITIONAL RULES IF YO
 A: Online forms for signing up will be posted in the Discord a few weeks before each competition.
 
 ### Q: Where will the competition take place?
-A: Check-in in the CF lobby, and you'll be directed where to go after that. We’ll be doing opening and closing ceremonies in one of the auditoriums, and the competition will be held in the 165/167 labs.
+A: Check-in in the CF lobby, and you'll be directed where to go after that. We’ll be doing opening and closing ceremonies in one of the auditoriums, and the competition will be held in the CF 165/167 labs.
 
 ### Q: What are the competition rules?
 A: Make sure all laptops and other devices are away and out of sight! Don't have any tabs open that aren't either 1) the competition website or 2) [DevDocs.io](https://devdocs.io/). You can have an IDE open to test your code, but don't use AI enabled plugins. Don't have any programs open other than your browser, your IDE, and the default calculator. You can talk amongst your team, but don't talk to other teams. Proctors will be checking on teams during the competition, and may ask to see your browser history if they notice anything suspicious.
@@ -29,7 +29,7 @@ A: You can use any language supported by the contest platform. The platform may 
 A: No. Each team will work on 1 lab computer. Barring technical difficulties, the lab computers should be kept as-is, so no attaching extra monitors/keyboards/mice/etc, even from other unused lab computers.
 
 ### Q: What are the rules on team formation?
-A: Teams should have exactly 3 competitors. No team can have more than 1 grad student, with one exception for ICPC-determinant competitions, where teams can have multiple grad students as long as all 3 members are ICPC eligible (see below)
+A: ICPC eligible teams should have exactly 3 competitors. Other teams may have less, but cannot have more than 1 grad student. ICPC eligible teams can have multiple grad students as long as all 3 members are ICPC eligible (see below)
 
 ### Q: What if I don't have a team, or can't find one?
 A: Check the #team-finding channel in the [Discord](https://discord.gg/SRvCZyF8sC) to connect with others who are looking. If all else fails, let the officers know and they will arrange one.
