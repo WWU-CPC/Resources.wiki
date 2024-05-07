@@ -1,3 +1,5 @@
+_Have a question? Try the [local competition FAQ](https://github.com/WWU-CPC/Resources/wiki/Local-Compeition-FAQ)!_
+
 ![A student holds up his prize for winning 1st place at a CPC Programming Competition: A WWU sweatshirt.](https://github.com/WWU-CPC/Resources/blob/main/photos/CK4A5333%20(2).JPG)
 _A student holds up their prize for winning 1st place at a CPC Programming Competition: A WWU sweatshirt._
 
