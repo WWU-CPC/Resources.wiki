@@ -46,3 +46,10 @@ This is where we keep our presentations and suggested problems for our weekly pr
   - Easier #2: [Find Median From Data Stream](https://leetcode.com/problems/find-median-from-data-stream/description/)
   - Harder #1: [Minimum Number Game](https://leetcode.com/problems/minimum-number-game/description/)
   - Harder #2: [Sort Characters by Frequency](https://leetcode.com/problems/sort-characters-by-frequency/description/)
+
+## Week 6- Tries
+### [Presentation](https://github.com/WWU-CPC/Resources/blob/main/prep-hour/6%20Tries.pdf)
+### Problem Set
+- Heaps
+  - Easier #1: [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/description/)
+  - Harder #1: [Word Search II](https://leetcode.com/problems/word-search-ii/description/)
