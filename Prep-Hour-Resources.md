@@ -52,4 +52,5 @@ This is where we keep our presentations and suggested problems for our weekly pr
 ### Problem Set
 - Tries
   - Easier #1: [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/description/)
+  - Easier #2: [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/)
   - Harder #1: [Word Search II](https://leetcode.com/problems/word-search-ii/description/)
