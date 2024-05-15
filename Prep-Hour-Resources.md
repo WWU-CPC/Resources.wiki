@@ -56,7 +56,7 @@ This is where we keep our presentations and suggested problems for our weekly pr
   - Harder #1: [Word Search II](https://leetcode.com/problems/word-search-ii/description/)
 
 ## Week 7- Graphs
-### [Presentation](https://github.com/WWU-CPC/Resources/blob/main/prep-hour/6%20Tries.pdf)
+### [Presentation](https://github.com/WWU-CPC/Resources/blob/18c19bd20927477f9ad534a4af3062bf74da76a1/prep-hour/7%20Graphs%20.pdf)
 ### Problem Set
 - Graphs
   - Easy #1: https://leetcode.com/problems/find-center-of-star-graph/description/
