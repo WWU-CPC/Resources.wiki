@@ -13,6 +13,7 @@ This is NECESSARY for surviving premajor classes. Lean on each other, form study
 - Shows the professor you care.
 - It opens the door to work with professors down the line.
 - YOU WILL NEED LETTERS OF RECCOMENDATION AND REFERENCES TO GET JOBS. Are you really going to ask a professor you've never had a face-to-face conversation with to vouch for you? Nuh uh. Go to office hours bro.
+- I promise most of them are really nice and not that scary. Even if they were mean and scary they'd probably still like you because you showed up to their office hours 😄 
 ## Did you know about the Pre-Masters Program?
 You can get your CS master's degree in just 5 years if you are getting a CS BS at Western. You should apply after you’ve gotten into the major and taken a few 300 level classes, but before you’ve taken any 400 level classes.
   - Why get a masters? You’ll make more money over the course of your life. You’ll have an advantage over other new grads. You put off the real world. Look at applications for jobs you want to get an idea of if you should get a masters.
