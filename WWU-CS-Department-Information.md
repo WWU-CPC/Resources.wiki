@@ -7,6 +7,8 @@ This is NECESSARY for surviving premajor classes. Lean on each other, form study
   - Join the [UNOFFICIAL WWU CS DISCORD](https://discord.gg/varc2vew85) to connect with alumni and classmates!
 ## PLEASE GO TO OFFICE HOURS!!
 **Why?**  
+- 1-on-1 help from the person who wrote the assignment you're struggling with... does that not sound helpful?
+- If you don't have questions (think harder? but also...) you can go just to ask them for career advice! Most of your professors have been in the industry, and can tell you about what their jobs were like and how they got there. This is a great way to start to figure out what you might do with your degree.
 - Easy access to connecting with professors is a unique opportunity at a school of this quality. 
 - Shows the professor you care.
 - It opens the door to work with professors down the line.
