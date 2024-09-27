@@ -15,11 +15,10 @@ _The CPC poses for a photo at a weekly meeting._
 ![The CPC poses for a photo in a computer lab.](https://github.com/WWU-CPC/Resources/blob/main/photos/cpc_meeting5.jpg)
 _The CPC poses for a photo in a computer lab._
 
-The club was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/) in 2022 for the purpose of competing in the then-remote (covid) ICPC competition. Once Dani graduated, [Robin Preble](https://www.linkedin.com/in/robin-preble/) took over the club until they decided to focus on other activities. At that point, [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/) took on the presidency (Spring 2023). Since this change in leadership, the club has expanded to doing more than ICPC prep, but it still considers doing well at the ICPC an important goal. This Spring (2024) we welcomed another President, [Autumn Davis](https://www.linkedin.com/in/autumn-davis-978640280/), who has served as an an officer for two quarters. She and Indie currently lead side-by-side as co-presidents.
+The CPC was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/) in 2022 to organize Western's competitors for the then-remote (Covid) ICPC. When Dani graduated, club leadership passed to [Robin Preble](https://www.linkedin.com/in/robin-preble/). When Robin decided to focus on other pursuits, the presidency was taken on by [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/) starting Spring 2023. Under Indie the club expanded its goals to include interview prep and hosting local competitions, in addition to advancing WWU's presence in the ICPC. In Spring 2024, [Autumn Davis](https://www.linkedin.com/in/autumn-davis-978640280/) joined Indie as co-president after serving as an an officer for two quarters. Following Indie's graduation, Autumn inherited the presidency in Fall 2024.
 
 # Who Are Our Officers?
-### Co-President: [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/)
-### Co-President: [Autumn Davis](https://www.linkedin.com/in/autumn-davis-978640280/)
+### President: [Autumn Davis](https://www.linkedin.com/in/autumn-davis-978640280/)
 ### Vice President: [Sky Duryee](https://www.linkedin.com/in/schuyler-duryee/)
 ### Officer: [Alice Griffith](https://www.linkedin.com/in/alice-griffith-2923a327b/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
 ### Officer: [Megan Lindhorst](https://www.linkedin.com/in/meghan-lindhorst-ba7aab225/)
