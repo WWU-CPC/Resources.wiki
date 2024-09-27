@@ -24,6 +24,7 @@ The CPC was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/)
 ### Officer: [Megan Lindhorst](https://www.linkedin.com/in/meghan-lindhorst-ba7aab225/)
 ### Officer: [Owen Wright](https://www.linkedin.com/in/owen-wright-9bab38256/)
 ### Officer: [Skyler Simpson](https://www.linkedin.com/in/skyler-simpson-0aa0102a8/)
+### Officer: [Katelynn Carlson](https://www.linkedin.com/in/katelynn-carlson-0466401a4/)
 
 # How do I join?
 - Show up to our weekly meetings (join our [Discord](https://discord.gg/SRvCZyF8sC) for location and time)
