@@ -19,12 +19,17 @@ The CPC was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/)
 
 # Who Are Our Officers?
 ### President: [Autumn Davis](https://www.linkedin.com/in/autumn-davis-978640280/)
-### Vice President: [Sky Duryee](https://www.linkedin.com/in/schuyler-duryee/)
-### Officer: [Alice Griffith](https://www.linkedin.com/in/alice-griffith-2923a327b/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-### Officer: [Megan Lindhorst](https://www.linkedin.com/in/meghan-lindhorst-ba7aab225/)
+### Vice President: [Skyler Simpson](https://www.linkedin.com/in/skyler-simpson-0aa0102a8)
+### Officer: [Alice Griffith](https://www.linkedin.com/in/alice-griffith-2923a327b/)
 ### Officer: [Owen Wright](https://www.linkedin.com/in/owen-wright-9bab38256/)
 ### Officer: [Skyler Simpson](https://www.linkedin.com/in/skyler-simpson-0aa0102a8/)
 ### Officer: [Katelynn Carlson](https://www.linkedin.com/in/katelynn-carlson-0466401a4/)
+## Alumni Officers
+- [Dani Sprague](https://www.linkedin.com/in/dani-sprague/) (Former President)
+- [Robin Preble](https://www.linkedin.com/in/robin-preble/) (Former President)
+- [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/) (Former President)
+- [Sky Duryee](https://www.linkedin.com/in/schuyler-duryee/) (Former Vice President)
+- [Megan Lindhorst](https://www.linkedin.com/in/meghan-lindhorst-ba7aab225/)
 
 # How do I join?
 - Show up to our weekly meetings (join our [Discord](https://discord.gg/SRvCZyF8sC) for location and time)
