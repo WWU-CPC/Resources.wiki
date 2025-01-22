@@ -21,8 +21,8 @@ The winners of local competitions and other contests CPC has participated in.
 
 ### Best Team Name: The Big O(no's)
 - Kyle Peterson
-- Adrien
-- Hamza
+- Adrien Heffleman
+- Hamza Aggabao
 
 ### Best Team Sign: Code 🐒s
 - Gavin McNichols
@@ -102,6 +102,8 @@ The winners of local competitions and other contests CPC has participated in.
 - Ian Royce
 
 ### Best Team Poster: For Loops at Freddy’s
+- Adrian Heffleman
+- Hanze Aggabao
 
 # ICPC Results
 ## ICPC 2024
@@ -113,4 +115,6 @@ The winners of local competitions and other contests CPC has participated in.
 # Others
 ## Summer Challenge 2024
 The 2024 Summer Challenge was a 2 month long contest where participants could win points for solving Leetcode problems. It was a great way to stay sharp from wherever you happened to be over Summer, and we hope to do it again each year!
-- **1st Place: 
+- **1st Place:** Sam Johnson
+- **2nd Place:** Sam Bardsley
+- **3rd Place:** Jeffrey
