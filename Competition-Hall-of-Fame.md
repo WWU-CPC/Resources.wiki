@@ -38,19 +38,70 @@ The winners of local competitions and other contests CPC has participated in.
 - Meghan Lindhorst
 
 ### 2nd Place: Iconically Pythonic
+- Sky Duryee
+- Majd Safi
+- Autumn Davis
 
 ### 3rd Place: Pseudorandonym
+- Abdiel Ramirez
+- Ian Royce
+- Jacob Barkhurst
+
+### Best Team Name: echo ${TEAMNAME}
+- Nina Ervin
+- Nathan Dearing
+- Seven Lewis
+
+### Best Team Sign: Array of Sunshine
+- Hidemi Mitani Shen
+- Diego Llanes
+- Michelle Fast
 
 ## Winter 2024
-**Feb 3:**
+**Feb 3:** The first ICPC Determinant competition, and so far the only one where the whole thing had to be put together without the president, vice president, and weekly problem picker, who were all competing! (all on the same team, no less)
+### 1st Place: Coding Cowboys
+- Sam Johnson
+- Meghan Lindhorst
+- Kaitlynn Carlson
+
+### 2nd Place: Gitpush Gatekeep Girlboss
+- Indie Cowan
+- Autumn Davis
+- Sky Duryee
+
+### 3rd Place: Bit Brawlers
+- Owen Wright
+- Joey Capps
+- Marvin Chan
+
+### Best Team Name: Ctrl-Alt-Defeat
+- Skyler Simpson
+- Max porter
+- Willow Hughes
 
 ## Fall 2023
-**Oct 3:**
-### 1st Place: 
+**Oct 3:** The one that started it all!
+### 1st Place: Psyche
+- Marvin Chan
+- Nate Pruitt
+- Hunter Tonkovich
 
-### 2nd Place: 
+### 2nd Place: Byte Brawlers
+- Owen Wright
+- Joey Capps
+- Josh Bishop
 
-### 3rd Place: 
+### 3rd Place: DJS
+- Jonas Loeser
+- Dylan Carroll
+- Sarah Coffland
+
+### Best Team Name: The Code Combinators: Supreme Protectors and Architects of the Digital Multiverse, Forging Legends and Shaping Destiny Across Boundless Virtual Realms
+- Leilani Bethancourt
+- Brian Rink
+- Ian Royce
+
+### Best Team Poster: For Loops at Freddy’s
 
 # ICPC Results
 ## ICPC 2024
