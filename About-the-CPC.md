@@ -23,7 +23,7 @@ The CPC was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/)
 ### Community Manager: [Owen Wright](https://www.linkedin.com/in/owen-wright-9bab38256/)
 ### Officer: [Katelynn Carlson](https://www.linkedin.com/in/katelynn-carlson-0466401a4/)
 ### Officer: [Anabel Bedlan](https://www.linkedin.com/in/anabel-bedlan/)
-- [Josh Crain](https://www.linkedin.com/in/joshua-crain-60956a230/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
+### Officer: [Josh Crain](https://www.linkedin.com/in/joshua-crain-60956a230/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
 ## Alumni Officers
 - [Dani Sprague](https://www.linkedin.com/in/dani-sprague/) (Former President)
 - [Robin Preble](https://www.linkedin.com/in/robin-preble/) (Former President)
