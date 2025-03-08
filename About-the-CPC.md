@@ -29,7 +29,7 @@ The CPC was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/)
 - [Robin Preble](https://www.linkedin.com/in/robin-preble/) (Former President)
 - [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/) (Former President)
 - [Sky Duryee](https://www.linkedin.com/in/schuyler-duryee/) (Former Vice President)
-- [Megan Lindhorst](https://www.linkedin.com/in/meghan-lindhorst-ba7aab225/)
+- [Meghan Lindhorst](https://www.linkedin.com/in/meghan-lindhorst-ba7aab225/)
 - [Alice Griffith](https://www.linkedin.com/in/alice-griffith-2923a327b/)
 
 # How do I join?
