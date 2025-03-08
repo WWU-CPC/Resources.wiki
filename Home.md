@@ -1,6 +1,6 @@
 # Welcome to the CPC Resources wiki!
-![The CPC poses for a photo at one of their weekly meetings.](https://github.com/WWU-CPC/Resources/blob/main/photos/cpc_meeting4.jpg)
-_The CPC poses for a photo at one of their weekly meetings._
+![The CPC poses for a photo at one of their weekly meetings.](https://github.com/WWU-CPC/Resources/blob/main/photos/aftercomp.jpg)
+_The CPC poses for a photo after one of their quarterly competitions._
 
 ### Here you can find everything you need to know about the Competitive Programming Club and the ICPC.
 
@@ -8,8 +8,8 @@ _The CPC poses for a photo at one of their weekly meetings._
 
 ### Don't forget to join our [Discord](https://discord.gg/SRvCZyF8sC) to stay up to date!
 
-![Three students work hard on a programming problem at the Spring 2024 CPC Programming Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/CK4A5312%20(1).JPG)
-_Three students work hard on a programming problem at the Winter 2024 CPC Programming Competition._
+![Three students work hard on a programming problem at the Spring 2024 CPC Programming Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_4172.JPG)
+_Students work hard on a programming problem at the Winter 2025 CPC Programming Competition._
 
 
 ## Quick Links:
@@ -25,5 +25,5 @@ _Three students work hard on a programming problem at the Winter 2024 CPC Progra
 - **[Presentations](Presentations "wikilink")**
 - **[Other Resources](Other-Resources "wikilink")**
 
-![Three students work hard on a programming problem at the Winter 2024 CPC Programming Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_5356.JPG)
-_Three students work hard on a programming problem at the Winter 2024 CPC Programming Competition._
+![Three students work hard on a programming problem at the Winter 2024 CPC Programming Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/FallComp2024.JPG)
+_Students showing of their team signs at the Fall 2024 CPC Programming Competition._
