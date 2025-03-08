@@ -8,7 +8,7 @@ _The CPC poses for a photo after one of their quarterly competitions._
 
 ### Don't forget to join our [Discord](https://discord.gg/SRvCZyF8sC) to stay up to date!
 
-![Three students work hard on a programming problem at the Spring 2024 CPC Programming Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_4172.jpg)
+![Three students work hard on a programming problem at the Spring 2024 CPC Programming Competition.](https://github.com/WWU-CPC/Resources/blob/main/photos/IMG_4177.jpg)
 _Students work hard on a programming problem at the Winter 2025 CPC Programming Competition._
 
 
