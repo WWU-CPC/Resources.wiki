@@ -1,6 +1,34 @@
 The winners of local competitions and other contests CPC has participated in.
 
 # WWU Local Competitions
+### 1st Place: Error 418
+- Daniel Venable
+- Sam Johnson
+![Error 418](https://github.com/WWU-CPC/Resources/blob/main/photos/halloffame/wi25/wi25_winners_1st.jpg)
+
+### 2nd Place: Neil and the Macneales
+- Neil Macneale
+![Neil and the Macneales](https://github.com/WWU-CPC/Resources/blob/main/photos/halloffame/wi25/wi25_winners_2nd.jpg)
+
+### 3rd Place: Suffer Overflow
+- Daniel Perry
+- Brian Rink
+- Sam Bardsley
+![Suffer Overflow](https://github.com/WWU-CPC/Resources/blob/main/photos/halloffame/wi25/wi25_winners_3rd.jpg)
+
+### Best Team Name: echo $TEAMNAME
+- Nathan Dearing
+- Nina Ervin
+- Ian Royce
+![echo $TEAMNAME](https://github.com/WWU-CPC/Resources/blob/main/photos/halloffame/wi25/wi25_winners_bestname.jpg)
+
+### Best Team Sign: Noodles with Tajin
+- Jeffrey Guo
+- Jordan Van
+- Israel Avendano
+![](https://github.com/WWU-CPC/Resources/blob/main/photos/halloffame/wi25/wi25_winners_sign.jpg]
+![Noodles with Tajin](https://github.com/WWU-CPC/Resources/blob/main/photos/halloffame/wi25/wi25_winners_signsign.jpg]
+
 ## Fall 2024
 **Nov 2:** The Fall 2024 competition was our biggest yet! An astounding **12 teams** with **36 competitors** showed. Many were freshmen and first-time members. We love to see it!
 
