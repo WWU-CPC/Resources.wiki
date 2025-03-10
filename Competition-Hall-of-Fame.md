@@ -26,8 +26,8 @@ The winners of local competitions and other contests CPC has participated in.
 - Jeffrey Guo
 - Jordan Van
 - Israel Avendano
-![](https://github.com/WWU-CPC/Resources/blob/main/photos/halloffame/wi25/wi25_winners_sign.jpg]
-![Noodles with Tajin](https://github.com/WWU-CPC/Resources/blob/main/photos/halloffame/wi25/wi25_winners_signsign.jpg]
+![Noodles with Tajin](https://github.com/WWU-CPC/Resources/blob/main/photos/halloffame/wi25/wi25_winners_sign.jpg]
+![Noodles with Tajin's sign](https://github.com/WWU-CPC/Resources/blob/main/photos/halloffame/wi25/wi25_winners_signsign.jpg]
 
 ## Fall 2024
 **Nov 2:** The Fall 2024 competition was our biggest yet! An astounding **12 teams** with **36 competitors** showed. Many were freshmen and first-time members. We love to see it!
