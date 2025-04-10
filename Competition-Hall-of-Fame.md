@@ -134,11 +134,38 @@ The winners of local competitions and other contests CPC has participated in.
 - Hanze Aggabao
 
 # ICPC Results
-## ICPC 2024
+## ICPC 2024 Regionals: D1
+### : Coding Cowboys
+- Sam Johnson
+- Meghan Lindhorst
+- Kaitlynn Carlson
 
-## ICPC 2023
+## ICPC 2023 Regionals: D2
+### Gold (onsite), Bronze (regionally): Coding Cowboys
+- Sam Johnson
+- Meghan Lindhorst
+- Kaitlynn Carlson
 
-## ICPC 2022
+### Silver (onsite), 4th Place (regionally): Gitpush, Gatekeep, Girlboss
+- Autumn Davis
+- Indie Cowan
+- Sky Duryee
+
+### Bronze (onsite), 5th Place (regionally): Array of Sunshine
+- Hidemi Mitani Shen
+- Sarah Coffland
+- Diego Llanes
+
+## ICPC 2022 Regionals: D2
+### Gold (onsite): Generative Pre-Trained Transformers
+- Sky Duryee
+- Joey Capps
+- Ethan Temple
+
+### Silver (onsite): Binary Bandits
+- Owen Wright
+- Indie Cowan
+- Joe Ewert
 
 # Others
 ## Summer Challenge 2024
