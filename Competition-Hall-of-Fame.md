@@ -1,6 +1,8 @@
 The winners of local competitions and other contests CPC has participated in.
 
 # WWU Local Competitions
+## Winter 2025
+**Nov 2**
 ### 1st Place: Error 418
 - Daniel Venable
 - Sam Johnson
@@ -86,7 +88,7 @@ The winners of local competitions and other contests CPC has participated in.
 - Michelle Fast
 
 ## Winter 2024
-**Feb 3:** The first ICPC Determinant competition, and so far the only one where the whole thing had to be put together without the president, vice president, and weekly problem picker, who were all competing! (all on the same team, no less)
+**Feb 3:** The first ICPC Determinant competition, and so far the only one where the whole thing had to be put together without the president, vice president, and weekly problem picker, who were all competing! (all on the same team, no less). Also the first appearance of undefeated reigning champs the Coding Cowboys, who never lost a local competition.
 ### 1st Place: Coding Cowboys
 - Sam Johnson
 - Meghan Lindhorst
@@ -135,10 +137,10 @@ The winners of local competitions and other contests CPC has participated in.
 
 # ICPC Results
 ## ICPC 2024 Regionals: D1
-### : Coding Cowboys
-- Sam Johnson
-- Meghan Lindhorst
-- Kaitlynn Carlson
+### Bronze (onsite), 23rd Place: Gigabyte Brawlers
+- Owen Wright
+- Nic Preisig
+- Joey Capps
 
 ## ICPC 2023 Regionals: D2
 ### Gold (onsite), Bronze (regionally): Coding Cowboys
@@ -157,12 +159,12 @@ The winners of local competitions and other contests CPC has participated in.
 - Diego Llanes
 
 ## ICPC 2022 Regionals: D2
-### Gold (onsite): Generative Pre-Trained Transformers
+### Gold (onsite), 5th Place (regionally): Generative Pre-Trained Transformers
 - Sky Duryee
 - Joey Capps
 - Ethan Temple
 
-### Silver (onsite): Binary Bandits
+### Silver (onsite), 17th Place (regionally): Binary Bandits
 - Owen Wright
 - Indie Cowan
 - Joe Ewert
