@@ -38,26 +38,31 @@ The winners of local competitions and other contests CPC has participated in.
 - Sam Johnson
 - Katelynn Carlson
 - Meghan Lindhorst
+![fa24_winners_1st](https://github.com/user-attachments/assets/84b60991-4e6c-4d92-a3af-87ab7fdf170c)
 
 ### 2nd Place: Terabyte Brawlers
 - Nicolas Preisig
 - Owen Wright
 - Graham Shupe
+![fa24_winners_2nd](https://github.com/user-attachments/assets/c9884ecc-2510-4f45-91f2-dedc09716ab5)
 
 ### 3rd Place: Petabyte Brawlers
 - Joey Capps
 - Max Schaefer
 - Caroline Kays
+![fa24_winners_3rd](https://github.com/user-attachments/assets/1aa0e47d-3ba5-4660-8454-5628e53da31b)
 
 ### Best Team Name: The Big O(no's)
 - Kyle Peterson
 - Adrien Heffleman
 - Hamza Aggabao
+![fa24_winners_name](https://github.com/user-attachments/assets/82696f0b-9ff2-4c5f-9bb8-8ba0dcba8162)
 
 ### Best Team Sign: Code 🐒s
 - Gavin McNichols
 - Natalie Hannis
 - Ian Royce
+![fa24_winners_sign](https://github.com/user-attachments/assets/77fae940-05fb-4ff4-abac-5f93127dd191)
 
 ## Spring 2024
 **May 18:**
