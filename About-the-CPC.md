@@ -23,7 +23,7 @@ The CPC was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/)
 ### Vice President (incoming): [Abdiel Ramirez](https://www.linkedin.com/in/abdiel-rg/)
 ### Vice President (outgoing): [Skyler Simpson](https://www.linkedin.com/in/skyler-simpson-0aa0102a8)
 ### Secretary: [Jackson Seal](https://www.linkedin.com/in/jackson-seal-68565a214/)
-### Public Outreach Officer: Preston Bushnell (https://www.linkedin.com/in/preston-bushnell/)
+### Public Outreach Officer: [Preston Bushnell](https://www.linkedin.com/in/preston-bushnell/)
 ### Public Outreach Officer: Sophia Sloan
 ### Community Manager: Ziggy
 ### Officer: [Katelynn Carlson](https://www.linkedin.com/in/katelynn-carlson-0466401a4/)
