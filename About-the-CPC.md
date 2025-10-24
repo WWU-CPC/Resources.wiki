@@ -18,19 +18,24 @@ _The CPC poses for a photo in a computer lab._
 The CPC was founded by [Dani Sprague](https://www.linkedin.com/in/dani-sprague/) in 2022 to organize Western's competitors for the then-remote (Covid) ICPC. When Dani graduated, club leadership passed to [Robin Preble](https://www.linkedin.com/in/robin-preble/). When Robin decided to focus on other pursuits, the presidency was taken on by [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/) starting Spring 2023. Under Indie the club expanded its goals to include interview prep and hosting local competitions, in addition to advancing WWU's presence in the ICPC. In Spring 2024, [Autumn Davis](https://www.linkedin.com/in/autumn-davis-978640280/) joined Indie as co-president after serving as an an officer for two quarters. Following Indie's graduation, Autumn inherited the presidency in Fall 2024.
 
 # Who Are Our Officers?
-### President: [Autumn Davis](https://www.linkedin.com/in/autumn-davis-978640280/)
-### Vice President: [Skyler Simpson](https://www.linkedin.com/in/skyler-simpson-0aa0102a8)
-### Community Manager: [Owen Wright](https://www.linkedin.com/in/owen-wright-9bab38256/)
-### Social Media Manager: [Anabel Bedlan](https://www.linkedin.com/in/anabel-bedlan/)
+### Co-President: [Anabel Bedlan](https://www.linkedin.com/in/anabel-bedlan/)
+### Co-President: [Autumn Davis](https://www.linkedin.com/in/autumn-davis-978640280/)
+### Vice President (incoming): [Abdiel Ramirez](https://www.linkedin.com/in/abdiel-rg/)
+### Vice President (outgoing): [Skyler Simpson](https://www.linkedin.com/in/skyler-simpson-0aa0102a8)
+### Secretary: [Jackson Seal](https://www.linkedin.com/in/jackson-seal-68565a214/)
+### Public Outreach Officer: Preston Bushnell (https://www.linkedin.com/in/preston-bushnell/)
+### Public Outreach Officer: Sophia Sloan
+### Community Manager: Ziggy
 ### Officer: [Katelynn Carlson](https://www.linkedin.com/in/katelynn-carlson-0466401a4/)
-### Officer: [Josh Crain](https://www.linkedin.com/in/joshua-crain-60956a230/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
 ## Alumni Officers
 - [Dani Sprague](https://www.linkedin.com/in/dani-sprague/) (Former President)
 - [Robin Preble](https://www.linkedin.com/in/robin-preble/) (Former President)
 - [Indie Cowan](https://www.linkedin.com/in/indiana-cowan/) (Former President)
 - [Sky Duryee](https://www.linkedin.com/in/schuyler-duryee/) (Former Vice President)
+- [Owen Wright](https://www.linkedin.com/in/owen-wright-9bab38256/) (Former Community Manager)
 - [Meghan Lindhorst](https://www.linkedin.com/in/meghan-lindhorst-ba7aab225/)
 - [Alice Griffith](https://www.linkedin.com/in/alice-griffith-2923a327b/)
+- [Josh Crain](https://www.linkedin.com/in/joshua-crain-60956a230/)
 
 # How do I join?
 - Show up to our weekly meetings (join our [Discord](https://discord.gg/SRvCZyF8sC) for location and time)
